@@ -1,0 +1,8 @@
+*.md
+!README.md
+.env
+.env.*
+*.key
+*.pem
+secrets*
+.DS_Store
